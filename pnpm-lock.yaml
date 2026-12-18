@@ -22,7 +22,7 @@ importers:
         version: 6.1.0
       element-plus:
         specifier: ^2.14.7
-        version: 2.14.8(vue@3.5.45(typescript@7.0.2))
+        version: 2.14.10(vue@3.5.45(typescript@7.0.2))
       mqtt:
         specifier: ^5.16.1
         version: 5.16.1
@@ -122,8 +122,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@ctrl/tinycolor@4.2.2':
-    resolution: {integrity: sha512-9rQHijqB2Rq6qOEC/xHaA6aPlsKGi5kmCQW50O1asn9g63XFeD5NmBwysriistW5Xx0JPafyD/TA7yk2S3pXGQ==}
+  '@ctrl/tinycolor@4.3.2':
+    resolution: {integrity: sha512-2UDbkHfMvSXVPLkj7VEwS9NMtu/miOOwkHGn7loA8zxUROlwpJF1UYqXfaIHIaHD4o5a80ouir6QyXbimLk9fg==}
     engines: {node: '>=14'}
 
   '@element-plus/icons-vue@2.3.2':
@@ -777,8 +777,8 @@ packages:
   echarts@6.1.0:
     resolution: {integrity: sha512-q0yaFPggC9FUdsWH4blavRWFmxdrIodbkoKNAjJudAI6CA9gNPxHtV2RcZNEepZVlk4yvBYkOkbk6HIVpIyHZA==}
 
-  element-plus@2.14.8:
-    resolution: {integrity: sha512-Z4Br45W9b8vWKvVHSTvbS6rRKmsLjmHCPXICJR6osl35+i+S2LCBs4NN8apLBkQiUh0pzS9labK5eCS7yzDhWw==}
+  element-plus@2.14.10:
+    resolution: {integrity: sha512-L1a9UR+xlIWt0jnybHZhRAwT3aH8CXl3bl4GjIB0N4UmjZ6oTiQg65XkdnH2TRNAbjShK+gyoQAVqW4/oRikHA==}
     peerDependencies:
       vue: ^3.3.7
 
@@ -1529,8 +1529,8 @@ packages:
   vscode-uri@3.2.0:
     resolution: {integrity: sha512-m2gXo3bn0G1kT9InzMf07fTbqMbGtyckj3bH5ktLO+1Ssv+yiATZ4dhwaQv9UZWxJh6E9IFGnQyjgWVDWVBDrg==}
 
-  vue-component-type-helpers@3.3.14:
-    resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
+  vue-component-type-helpers@3.4.2:
+    resolution: {integrity: sha512-DP2/UIb/9INV26+rFzy0PBZmxpjfEP84h32bNJIUmxwHqHlx2PoC09TZLUVWnU+jYIrVJViAnGUMIGPUC9srOQ==}
 
   vue-echarts@8.3.2:
     resolution: {integrity: sha512-FbJD49OZZZv1I8aclHQ+gcQxU+Y9nNWQMuod1sewE7/YjGQUJAaeVcf6WrSfQDBRPke+WoVsUtdRFIqPOsRrnw==}
@@ -1665,7 +1665,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@ctrl/tinycolor@4.2.2': {}
+  '@ctrl/tinycolor@4.3.2': {}
 
   '@element-plus/icons-vue@2.3.2(vue@3.5.45(typescript@7.0.2))':
     dependencies:
@@ -2301,9 +2301,9 @@ snapshots:
       tslib: 2.3.0
       zrender: 6.1.0
 
-  element-plus@2.14.8(vue@3.5.45(typescript@7.0.2)):
+  element-plus@2.14.10(vue@3.5.45(typescript@7.0.2)):
     dependencies:
-      '@ctrl/tinycolor': 4.2.2
+      '@ctrl/tinycolor': 4.3.2
       '@element-plus/icons-vue': 2.3.2(vue@3.5.45(typescript@7.0.2))
       '@floating-ui/dom': 1.8.0
       '@popperjs/core': '@sxzz/popperjs-es@2.11.8'
@@ -2318,7 +2318,7 @@ snapshots:
       memoize-one: 6.0.0
       normalize-wheel-es: 1.2.0
       vue: 3.5.45(typescript@7.0.2)
-      vue-component-type-helpers: 3.3.14
+      vue-component-type-helpers: 3.4.2
 
   entities@7.0.1: {}
 
@@ -3038,7 +3038,7 @@ snapshots:
 
   vscode-uri@3.2.0: {}
 
-  vue-component-type-helpers@3.3.14: {}
+  vue-component-type-helpers@3.4.2: {}
 
   vue-echarts@8.3.2(echarts@6.1.0)(vue@3.5.45(typescript@7.0.2)):
     dependencies:
